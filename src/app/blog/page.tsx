@@ -1,9 +1,8 @@
 
-import React, { Profiler } from 'react'
+
 import BlogComponent from '../components/blogComponent'
 import { blogType } from '../lib/blog/blog-type'
-import { profile } from 'console'
-import { ProductComponent } from '../components/ProductComponent'
+
 
 export default function BlogPage() {
     //rendering many data passby props 
